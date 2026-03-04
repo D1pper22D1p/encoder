@@ -1,0 +1,14 @@
+C:\Users\PC-7\Desktop\encoder\src_csharp\bin\Debug\net10.0\src_csharp.exe
+C:\Users\PC-7\Desktop\encoder\src_csharp\bin\Debug\net10.0\src_csharp.deps.json
+C:\Users\PC-7\Desktop\encoder\src_csharp\bin\Debug\net10.0\src_csharp.runtimeconfig.json
+C:\Users\PC-7\Desktop\encoder\src_csharp\bin\Debug\net10.0\src_csharp.dll
+C:\Users\PC-7\Desktop\encoder\src_csharp\bin\Debug\net10.0\src_csharp.pdb
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.AssemblyInfoInputs.cache
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.AssemblyInfo.cs
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.csproj.CoreCompileInputs.cache
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.dll
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\refint\src_csharp.dll
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.pdb
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\src_csharp.genruntimeconfig.cache
+C:\Users\PC-7\Desktop\encoder\src_csharp\obj\Debug\net10.0\ref\src_csharp.dll

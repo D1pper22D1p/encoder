@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build C++ DLL",
+            "type": "shell",
+            "command": "cmake -S LibEncoder -B LibEncoder/build && cmake --build LibEncoder/build",
+            "group": "build"
+        },
+        {
+            "label": "Build C# App",
+            "type": "process",
+            "command": "dotnet",
+            "args": ["build", "App/App.csproj"],
+            "group": "build",
+            "dependsOn": ["Build C++ DLL"]
+        }
+    ]
+}
